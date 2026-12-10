@@ -1,5 +1,11 @@
 # Change log
 
+## 0.12.7
+
+### Changes:
+
+1. Dependency update
+
 ## 0.12.6
 
 ### Fixes
